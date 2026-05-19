@@ -1,1 +1,3 @@
-## Welcome to the Insightful Phish Wiki
+
+# Welcome to the Insightful Phish Wiki
+<img width="1067" height="533" alt="Banner" src="https://github.com/user-attachments/assets/82a7137e-a19d-48c4-8c1e-7e95b1795ddd" />
