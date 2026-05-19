@@ -1,4 +1,5 @@
-<img width="200" height="200" alt="Final IP Logo (LIGHT) No Background" src="https://github.com/user-attachments/assets/76781dc9-5f1d-41b0-877a-9112bd3a1ec1" /> 
+<img width="200" height="200" alt="Final IP Logo (DARK) Background" src="https://github.com/user-attachments/assets/539cf2a3-82bb-4b77-8ed5-8cd95316b2f7" />
+
 
 # Registration with Insightful Phish 
 
@@ -20,6 +21,7 @@ Creating an _Insightful Phish_ account allows users to access cybersecurity awar
 > Once registration is successful, your account will be created and you will automatically be redirected to the **Login** (`/login`) page.
 
 ## Password Requirements
+
 For security purposes, passwords must meet the following requirements:
 * Minimum of 8 characters.
 * At least one uppercase letter.
