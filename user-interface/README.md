@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This catalogue lists the screenshots used by the Demo 3 User Manual and Admin User Manual. Screenshots should show usable, implemented screens only.
+This catalogue lists the screenshots used by the Demo 4 User Manual and Admin User Manual. Screenshots should show usable, implemented screens only.
 
 ## Capture and Privacy Rules
 
@@ -10,7 +10,7 @@ Use demo accounts and sample organisations only. Before committing a screenshot,
 
 ## Public and Account Flows
 
-Screenshots in this group support the [User Manual](../Demo-3-User-Manual) and cover public access, registration, verification, password recovery, and account management.
+Screenshots in this group support the [User Manual](../Demo-4-User-Manual) and cover public access, registration, verification, password recovery, and account management.
 
 | Screenshot                                            | Manual section                              | Notes                                       |
 | ----------------------------------------------------- | ------------------------------------------- | ------------------------------------------- |
@@ -28,7 +28,7 @@ Screenshots in this group support the [User Manual](../Demo-3-User-Manual) and c
 
 ## Trainee Campaign Workflows
 
-These [User Manual](../Demo-3-User-Manual) screenshots cover the integrated Campaigns page, training content, quizzes, results, simulated inbox and details page.
+These [User Manual](../Demo-4-User-Manual) screenshots cover the integrated Campaigns page, training content, quizzes, results, simulated inbox and details page.
 
 | Screenshot                              | Manual section                       | Notes                                    |
 | --------------------------------------- | ------------------------------------ | ---------------------------------------- |
@@ -42,7 +42,7 @@ These [User Manual](../Demo-3-User-Manual) screenshots cover the integrated Camp
 
 ## Organisation Admin Flows
 
-Screenshots cover Organisation registration and initial setup in the [User Manual](../Demo-3-User-Manual), plus Organisation management screens in the [Admin User Manual](../Demo-3-Admin-User-Manual).
+Screenshots cover Organisation registration and initial setup in the [User Manual](../Demo-4-User-Manual), plus Organisation management screens in the [Admin User Manual](../Demo-4-Admin-User-Manual).
 
 | Screenshot                                                          | Manual Section                            | Notes                             |
 | ------------------------------------------------------------------- | ----------------------------------------- | --------------------------------- |
@@ -60,7 +60,7 @@ Screenshots cover Organisation registration and initial setup in the [User Manua
 
 ## Organisation Campaign Workflows
 
-These [Admin User Manual](../Demo-3-Admin-User-Manual) screenshots cover Organisation Campaign management, assignment, and insights.
+These [Admin User Manual](../Demo-4-Admin-User-Manual) screenshots cover Organisation Campaign management, assignment, and insights.
 
 | Screenshot                                                | Manual Section                 | Notes                                   |
 | --------------------------------------------------------- | ------------------------------ | --------------------------------------- |
@@ -74,7 +74,7 @@ These [Admin User Manual](../Demo-3-Admin-User-Manual) screenshots cover Organis
 
 ## Insightful Phish Admin Flows
 
-These [Admin User Manual](../Demo-3-Admin-User-Manual) screenshots cover Organisation request review, Organisation details, onboarding timeline reviews, setup resend, and platform management screens.
+These [Admin User Manual](../Demo-4-Admin-User-Manual) screenshots cover Organisation request review, Organisation details, onboarding timeline reviews, setup resend, and platform management screens.
 
 | Screenshot                                                | Manual Section                                 | Notes                                                   |
 | --------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------- |
@@ -92,7 +92,7 @@ These [Admin User Manual](../Demo-3-Admin-User-Manual) screenshots cover Organis
 
 ## Platform Campaign Workflows
 
-These [Admin User Manual](../Demo-3-Admin-User-Manual) screenshots cover the integrated Platform Campaign list, builder, and lifecycle detail.
+These [Admin User Manual](../Demo-4-Admin-User-Manual) screenshots cover the integrated Platform Campaign list, builder, and lifecycle detail.
 
 | Screenshot                                                     | Manual Section            | Notes                                  |
 | -------------------------------------------------------------- | ------------------------- | -------------------------------------- |
@@ -104,6 +104,6 @@ These [Admin User Manual](../Demo-3-Admin-User-Manual) screenshots cover the int
 
 When a screenshot is used please keep the same file name in this catalogue so reviewers can trace every image back to its workflow.
 
-- **[User Manual](../Demo-3-User-Manual)**
-- **[Admin User Manual](../Demo-3-Admin-User-Manual)**
-- **[Demo 3 Documentation Home](../README.md)**
+- **[User Manual](../Demo-4-User-Manual)**
+- **[Admin User Manual](../Demo-4-Admin-User-Manual)**
+- **[Wiki Home](../Home)**
